@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📖 Tasmeea – Full Quran Voice Matcher</title>
+    <!-- Google Fonts for elegant Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📖 تسميع (Tasmeea)</h1>
+        <div class="sub">Voice recognition · Full Quran search · Error highlighting</div>
+
+        <!-- Loading indicator -->
+        <div id="loadingBar" class="loading-status">⏳ Loading the entire Quran... (one-time download)</div>
+
+        <div class="mic-area">
+            <button id="startBtn">🎤 Start Reciting</button>
+            <button id="stopBtn" disabled>⏹ Stop</button>
+        </div>
+
+        <div class="transcript-box">
+            <div class="label">🗣️ Your spoken text</div>
+            <div id="transcript">Press "Start Reciting" and speak any Ayah...</div>
+        </div>
+
+        <div id="status" class="status">⚡ Waiting for Quran data to load...</div>
+
+        <div id="resultBox" class="result-box">
+            <div class="match-title">✨ Closest Matched Verse</div>
+            <div id="matchedVerse" class="quran-verse"></div>
+            <div id="surahInfo" class="surah-info"></div>
+            <div id="accuracyDisplay" class="accuracy">Accuracy: <span id="accPercent">0%</span></div>
+        </div>
+
+        <div class="note">
+            ⚠️ Browser-based recognition is limited. Speak clearly in a quiet environment.<br>
+            Supported browsers: <strong>Chrome</strong> &amp; <strong>Edge</strong>.
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
